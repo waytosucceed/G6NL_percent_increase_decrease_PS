@@ -1,0 +1,168 @@
+{
+  "heading": "Percentage Increase And Decrease",
+  "topics": [
+    {
+        "heading": "Percentage Increase And Decrease",
+        "questions": [
+  {
+    "questionNo": 1,
+    "question": ["Increase $300 by 40%."],
+    "options": [
+      { "text": "$400" },
+      { "text": "$420" },
+      { "text": "$430" },
+      { "text": "$440" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": ["Increase $180 by 35%."],
+    "options": [
+      { "text": "$230" },
+      { "text": "$240" },
+      { "text": "$243" },
+      { "text": "$250" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 3,
+    "question": ["Raise $160 by 20%."],
+    "options": [
+      { "text": "$180" },
+      { "text": "$188" },
+      { "text": "$192" },
+      { "text": "$200" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 4,
+    "question": ["Raise $400 by 12.5%."],
+    "options": [
+      { "text": "$450" },
+      { "text": "$445" },
+      { "text": "$440" },
+      { "text": "$460" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 5,
+    "question": ["Add 25% of 24 kg to it."],
+    "options": [
+      { "text": "27 kg" },
+      { "text": "28 kg" },
+      { "text": "29 kg" },
+      { "text": "30 kg" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 6,
+    "question": ["Add 18.5% of 60 kg to it."],
+    "options": [
+      { "text": "70.5 kg" },
+      { "text": "71.0 kg" },
+      { "text": "71.1 kg" },
+      { "text": "711 kg" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 7,
+    "question": ["Decrease $500 by 30%."],
+    "options": [
+      { "text": "$350" },
+      { "text": "$345" },
+      { "text": "$340" },
+      { "text": "$335" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 8,
+    "question": ["Decrease $240 by 22.5%."],
+    "options": [
+      { "text": "$180" },
+      { "text": "$184" },
+      { "text": "$185" },
+      { "text": "$186" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 9,
+    "question": ["Reduce $360 by 40%."],
+    "options": [
+      { "text": "$216" },
+      { "text": "$215" },
+      { "text": "$212" },
+      { "text": "$220" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 10,
+    "question": ["Reduce $280 by 12.5%."],
+    "options": [
+      { "text": "$240" },
+      { "text": "$245" },
+      { "text": "$246" },
+      { "text": "$250" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 11,
+    "question": ["Take away 20% of 45 kg."],
+    "options": [
+      { "text": "34 kg" },
+      { "text": "35 kg" },
+      { "text": "36 kg" },
+      { "text": "37 kg" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 12,
+    "question": ["Take away 9.5% of 120 kg."],
+    "options": [
+      { "text": "108.6 kg" },
+      { "text": "109 kg" },
+      { "text": "109.5 kg" },
+      { "text": "110 kg" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 13,
+    "question": ["______ litres is 30% more than 80 litres."],
+    "input": [""],
+    "answer": ["104"]
+  },
+  {
+    "questionNo": 14,
+    "question": ["______ litres is 16.5% more than 400 litres."],
+    "input": [""],
+    "answer": ["466"]
+  },
+  {
+    "questionNo": 15,
+    "question": ["______ litres is 35% less than 200 litres."],
+    "input": [""],
+    "answer": ["130"]
+  },
+  {
+    "questionNo": 16,
+    "question": ["______.______ litres is 15.5% less than 500 litres."],
+    "input": ["",""],
+    "answer": ["422","5"]
+  }
+]
+
+
+      }
+  ]
+}
